@@ -150,7 +150,7 @@ export default function CircleCarousel() {
   }, []);
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h">
       <div className="scroll-container">
         {/* TEXT SECTION */}
         <div className="text-container">
