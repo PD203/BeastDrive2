@@ -323,22 +323,22 @@ export default function CircleCarousel() {
             transform-style: preserve-3d;
         }
 
-        .carousel-scene {
+       .carousel-scene {
             position: relative;
-            width: 320px;
-            height: 420px;
+            width: 400px;
+            height: 520px;
             transform-style: preserve-3d;
             transition: transform 1.2s cubic-bezier(0.23, 1, 0.32, 1);
         }
 
         .carousel-item {
             position: absolute;
-            width: 320px;
-            height: 420px;
+            width: 400px;
+            height: 520px;
             left: 50%;
             top: 50%;
-            margin-left: -160px;
-            margin-top: -210px;
+            margin-left: -200px;
+            margin-top: -260px;
             border-radius: 24px;
             
             border: 1px solid rgba(255, 255, 255, 0.1);
